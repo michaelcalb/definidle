@@ -4,7 +4,7 @@
 
 ## ⚙️ Under the Hood
 
-- A random word is fetched daily from the [Random Word API](https://random-word-api.vercel.app/).
+- A random word is fetched daily from the [Random Word API - API Ninjas](https://api-ninjas.com/api/randomword).
 - Definitions and metadata come from [dictionaryapi.dev](https://dictionaryapi.dev/).
 - The word of the day is stored in **MongoDB**.
 - An [Upstash Scheduler](https://upstash.com/scheduler) triggers the word update once a day.
